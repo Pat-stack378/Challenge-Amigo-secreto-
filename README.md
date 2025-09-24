@@ -72,9 +72,3 @@ Personalizar mensagens de alerta ou o texto exibido no sorteio
 
 Este projeto é livre para uso pessoal e educacional.
 
-
----
-
-Quer que eu também faça um README com badges e emojis para deixar mais estiloso (como os projetos do GitHub com ícones de linguagem e status)?
-Ou prefere um README simples como esse para manter bem minimalista?
-
