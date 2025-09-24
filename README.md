@@ -1,7 +1,4 @@
-Perfeito! 👌 Agora que você me enviou o código, eu posso criar um README bem organizado e descritivo para o seu projeto, explicando exatamente o que ele faz. Aqui está uma versão pronta para você usar:
 
-
----
 
 🎁 Challenge Amigo Secreto
 
